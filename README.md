@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Ruturaj 👋
 
-<!--
-**ruturaj669/ruturaj669** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student and beginner web developer from India.
 
-Here are some ideas to get you started:
+## Skills
+- HTML
+- CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Travel Booking Form
+
+## Goals
+- Become a professional developer
+- Build real-world projects
