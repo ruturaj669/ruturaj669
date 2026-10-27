@@ -1,14 +1,31 @@
-# Hi, I'm Ruturaj 👋
+Hey, I'm Ruturaj 👋
 
-I'm a student and beginner web developer from India.
+🎓 Student | 🐍 Python Learner | 💻 Aspiring Developer
 
-## Skills
-- HTML
-- CSS
+I'm a student from India learning Python and exploring software development one step at a time.
 
-## Projects
-- Travel Booking Form
+Currently focused on improving my programming fundamentals, developing logical thinking, and building projects as I learn.
 
-## Goals
-- Become a professional developer
-- Build real-world projects
+🚀 Currently Learning
+
+- Python programming
+- Object-Oriented Programming (OOP)
+- Problem-solving and logical thinking
+- Git and GitHub
+
+🛠️ Projects
+
+- 🎓 Student Management System — a Python project for managing student records and practicing programming concepts.
+
+🎯 My Goals
+
+- Strengthen my Python fundamentals
+- Build useful, real-world projects
+- Improve my problem-solving skills
+- Become a professional software developer
+
+🌱 My Journey
+
+Still learning. Still building. Always improving.
+
+One line of code at a time. 🚀
